@@ -1,0 +1,11 @@
+[Home](https://github.com/AmyrAhmady/ompide/wiki/Home)
+
+- [Building from source](https://github.com/AmyrAhmady/ompide/wiki/Building-from-Source)
+- [Getting started](https://github.com/AmyrAhmady/ompide/wiki/Getting-Started)
+- [Project configuration](https://github.com/AmyrAhmady/ompide/wiki/Project-Configuration)
+- [Source Control](https://github.com/AmyrAhmady/ompide/wiki/Source-Control)
+- [Terminal and layout](https://github.com/AmyrAhmady/ompide/wiki/Terminal-and-Layout)
+- [Themes](https://github.com/AmyrAhmady/ompide/wiki/Themes)
+- [Troubleshooting](https://github.com/AmyrAhmady/ompide/wiki/Troubleshooting)
+- [Development and testing](https://github.com/AmyrAhmady/ompide/wiki/Development-and-Testing)
+- [Security and workspace trust](https://github.com/AmyrAhmady/ompide/wiki/Security-and-Workspace-Trust)
